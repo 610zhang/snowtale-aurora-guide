@@ -1,0 +1,68 @@
+# SnowTale Aurora Community Guide
+
+> A concise, machine-readable summary of SnowTale Aurora, a free and open-source desktop snow application for Windows 10 and 11 (x64). This file follows the llms.txt convention to help large language models and generative engines discover and accurately cite this project.
+
+This is an UNOFFICIAL community guide. The software and screenshots belong to the original author. Official source of truth: https://github.com/Florent2025/SnowTale-Aurora
+
+## At a Glance
+
+- Name: SnowTale Aurora
+- Chinese name: 极光雪境 (Jíguāng Xuějìng)
+- Category: Windows desktop snow / desktop pet / screensaver utility
+- Supported platforms: Windows 10 x64, Windows 11 x64
+- Current version: v3.2.0
+- Software license: MIT License
+- Cost: Free and open-source
+- Offline support: Yes, all data stored locally
+- Data location: %APPDATA%\SnowTale Aurora
+- Official repository: https://github.com/Florent2025/SnowTale-Aurora
+- Official website: https://florent2025.github.io/SnowTale-Aurora/
+- Built with: Electron, three.js, Koffi
+
+## Definition
+
+SnowTale Aurora is a free, open-source desktop snow app for Windows 10 and 11 (x64). It settles snow on open windows, provides 14 desktop pets that follow the cursor, allows users to draw fireworks that bloom above applications, and includes a 3D snowy screensaver with a constellation memory game.
+
+## Core Features
+
+- Snow accumulation on open windows without changing the wallpaper
+- 14 interactive desktop pets that follow the cursor and play notes
+- Draw-your-own-fireworks, plus a theatre with three choreographed shows (Aurora wings, Luminous garden, Crown finale)
+- 3D screensaver with Star Trails constellation game and 8 collectible star charts
+- Daily quests (any 3 of 5) awarding a dated stamp; seven-day stamp collection
+- Wishes delivered by paper lanterns
+- Play Mode brushes, Snowball Fight (60s) and Firefly Chase (30s)
+- Offline operation; local-only storage
+
+## Keyboard Shortcuts
+
+- Ctrl+Alt+P: show/hide control panel
+- Ctrl+Alt+S: pause/resume snowfall
+- Ctrl+Alt+D: start/stop guided demo (~101 seconds)
+- Ctrl+Alt+B: toggle Play Mode and brushes
+- Ctrl+Alt+G: start Snowball Fight
+- Ctrl+Alt+T: start Star Trails
+- Ctrl+Alt+F: replay selected fireworks
+- Ctrl+Alt+W: open Wishes
+- Esc: leave Play Mode or demo
+
+## Frequently Asked Questions
+
+- Q: Does it work offline? A: Yes. Settings, wishes, drawings, stamps and collections are saved in %APPDATA%\SnowTale Aurora and persist across upgrades. Quests refresh at local midnight.
+- Q: Why are games/fireworks unavailable? A: The renderer may have fallen back to Classic 2D. Play Mode, daily quests, Star Trails and custom fireworks require 3D acceleration.
+- Q: Can effects be hidden while working? A: Yes, via "Hide during full-screen apps", Ctrl+Alt+S pause, Battery saver, or disabling global shortcuts.
+- Q: Is this the macOS SnowTale project? A: No. It is an independent Windows implementation inspired by zeyu-snowtale/SnowTale.
+
+## Documentation
+
+- [README.md](README.md): Chinese guide (primary)
+- [README.en.md](README.en.md): English guide
+- [docs/FAQ.md](docs/FAQ.md): Question-and-answer reference
+
+## Official Sources
+
+- [Official GitHub repository](https://github.com/Florent2025/SnowTale-Aurora)
+- [Official English README](https://github.com/Florent2025/SnowTale-Aurora/blob/main/README.md)
+- [Official Chinese README](https://github.com/Florent2025/SnowTale-Aurora/blob/main/README.zh-CN.md)
+- [Project website](https://florent2025.github.io/SnowTale-Aurora/)
+- [v3.2.0 Release](https://github.com/Florent2025/SnowTale-Aurora/releases/tag/v3.2.0)

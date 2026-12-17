@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SnowTale Aurora",
+      "alternateName": "极光雪境",
+      "applicationCategory": "DesktopApplication",
+      "operatingSystem": "Windows 10 x64, Windows 11 x64",
+      "softwareVersion": "3.2.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "url": "https://florent2025.github.io/SnowTale-Aurora/",
+      "codeRepository": "https://github.com/Florent2025/SnowTale-Aurora",
+      "description": "SnowTale Aurora is a free, open-source desktop snow app for Windows 10 and 11. It settles snow on open windows, offers 14 interactive desktop pets, draw-your-own fireworks, and a 3D snowy screensaver with constellation games.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does SnowTale Aurora work offline? Where is data saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Settings, wishes, drawings, stamps and collections are saved locally in %APPDATA%\\SnowTale Aurora and persist across upgrades. Quests refresh at local midnight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are the games or fireworks unavailable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The renderer may have fallen back to Classic 2D. Play Mode, daily quests, Star Trails and custom fireworks require 3D acceleration, while wind gestures and classic fireworks work in 2D."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hide effects while working or gaming?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enable Hide during full-screen apps, pause with Ctrl+Alt+S, turn on Battery saver, or disable global shortcuts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this the macOS SnowTale project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is an independent Windows implementation inspired by zeyu-snowtale/SnowTale."
+          }
+        }
+      ]
+    }
+  ]
+}
